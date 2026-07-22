@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DSU Surprise Quiz</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f2f2f2;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+}
+
+.container{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    width:320px;
+}
+
+h2{
+    text-align:center;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#4285F4;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#3367D6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>DSU Surprise Quiz</h2>
+
+    <input type="text" id="name" placeholder="Enter Name">
+    <input type="number" id="roll" placeholder="Roll No.">
+    <input type="text" id="class" placeholder="Class">
+
+    <button onclick="startQuiz()">Start Quiz</button>
+</div>
+
+<script>
+function startQuiz(){
+
+let name = document.getElementById("name").value;
+let roll = document.getElementById("roll").value;
+let cls = document.getElementById("class").value;
+
+if(name=="" || roll=="" || cls==""){
+    alert("Please fill all details!");
+    return;
+}
+
+window.open("https://youtu.be/dQw4w9WgXcQ?si=UE63wDcDH3wCeits", "_blank");
+
+}
+</script>
+
+</body>
+</html>
